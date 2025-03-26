@@ -1,5 +1,5 @@
 # MDD2025-01 Wiki
-
+# Seja Bem Vindo
 ## Visão Geral
 Este repositório contém scripts SQL para criação e manipulação de tabelas no banco de dados.
 
